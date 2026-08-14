@@ -5,9 +5,11 @@ module.exports = {
     moduleFileExtensions: ["js", "ts"],
     testEnvironment: "node",
     testMatch: ["**/*.test.ts"],
-    testRunner: "jest-circus/runner",
     transform: {
         "^.+\\.ts$": "ts-jest"
+    },
+    moduleNameMapper: {
+        "^@google-cloud/storage$": "<rootDir>/__mocks__/@google-cloud/storage.ts"
     },
     verbose: true
 };
